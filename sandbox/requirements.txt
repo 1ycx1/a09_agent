@@ -1,0 +1,8 @@
+# sandbox/requirements.txt
+
+# 当前 sandbox_manager 使用的库均属于 Python 标准库，无需额外安装。
+# 如果后续需要支持 pandas、numpy、matplotlib、openpyxl、graphviz 等，
+# 请在此添加相应包名及版本号，例如：
+# pandas>=1.5.0
+# numpy>=1.24.0
+# matplotlib>=3.7.0
